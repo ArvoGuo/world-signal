@@ -1,0 +1,56 @@
+[
+  {
+    "file": "images/jLB6QtVl.jpg",
+    "source": "https://i.imgur.com/jLB6QtVl.jpg",
+    "thread": "https://intofpv.com/t-tiny-jst-connectors-diagrams",
+    "caption": "左起为 SH 1.0mm、Molex PicoBlade 1.25mm、ZH 1.5mm；右侧是 XH 2.5mm。图中的 Nano / Micro 是俗称，旧设备配套列表不代表所有版本兼容。"
+  },
+  {
+    "file": "images/zdqaAfnl.jpg",
+    "source": "https://i.imgur.com/zdqaAfnl.jpg",
+    "thread": "https://intofpv.com/t-tiny-jst-connectors-diagrams",
+    "caption": "上下两排展示不同观察方向。重点比较定位凸缘、端子窗口和侧壁，而不是只比较白色外壳的大小。"
+  },
+  {
+    "file": "images/6mTsil8l.jpg",
+    "source": "https://i.imgur.com/6mTsil8l.png",
+    "thread": "https://intofpv.com/t-tiny-jst-connectors-diagrams",
+    "caption": "PH 是 2.0mm；GH 是 1.25mm。XH 与 EH 虽同为 2.5mm，也不能仅凭针距判断互插。图中 ZH 一行没有实物图。"
+  },
+  {
+    "file": "images/WGX3ijhl.jpg",
+    "source": "https://i.imgur.com/WGX3ijhl.png",
+    "thread": "https://intofpv.com/t-tiny-jst-connectors-diagrams",
+    "caption": "PicoBlade 为 1.25mm；同图还列出 RCY、Molex SL、圆孔电源和天线接头。它们用途与配合结构各不相同。"
+  },
+  {
+    "file": "images/fyttKZOl.jpg",
+    "source": "https://i.imgur.com/fyttKZOl.jpg",
+    "thread": "https://intofpv.com/t-tiny-jst-connectors-diagrams",
+    "caption": "观察五个端子位置和两侧凸缘。针数变多不意味着针距改变；可测首尾中心距，再除以间隔数。"
+  },
+  {
+    "file": "images/6v6VM2al.jpg",
+    "source": "https://i.imgur.com/6v6VM2al.jpg",
+    "thread": "https://intofpv.com/t-tiny-jst-connectors-diagrams",
+    "caption": "观察金属针、外壳导向结构和顶部配合开口，和下一张线端一起看。"
+  },
+  {
+    "file": "images/4VwVdGCl.jpg",
+    "source": "https://i.imgur.com/4VwVdGCl.jpg",
+    "thread": "https://intofpv.com/t-tiny-jst-connectors-diagrams",
+    "caption": "顶部锁扣是识别线索之一。不能把同为 1.25mm 的 PicoBlade 或商家所谓 MX 直接当作配对件。"
+  },
+  {
+    "file": "images/SSkqV1Ml.jpg",
+    "source": "https://i.imgur.com/SSkqV1Ml.jpg",
+    "thread": "https://intofpv.com/t-tiny-jst-connectors-diagrams",
+    "caption": "原帖使用 LOSI / Walkera 名称；购买时仍需核对具体尺寸、配对端和极性，不根据图片中的红黑方向推断自己的线序。"
+  },
+  {
+    "file": "images/W1yZ4g6l.jpg",
+    "source": "https://i.imgur.com/W1yZ4g6l.gif",
+    "thread": "https://intofpv.com/t-tiny-jst-connectors-diagrams",
+    "caption": "这张图属于射频连接器：U.FL、W.FL、MHF、SMA 等不能因外观接近就混用，也不是前面电池接头的替代品。"
+  }
+]
